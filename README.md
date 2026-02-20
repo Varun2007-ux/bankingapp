@@ -1,4 +1,4 @@
-# 🏦 Mini Banking System
+# 🏦 Smart Banking System
 
 ## 📌 Project Description
 
